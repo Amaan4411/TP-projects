@@ -15,7 +15,7 @@ buttons.forEach(function (button) {
     } else if (e.target === green) {
       body.style.background = "#166534";
     } else {
-      body.style.backgroundColor = "#334155";
+      body.style.backgroundColor = "#64748b";
     }
   });
 });
